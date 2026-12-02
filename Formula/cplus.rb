@@ -1,9 +1,9 @@
 class Cplus < Formula
   desc "Experimental, safety-oriented systems programming language and toolchain"
   homepage "https://cplus-lang.dev"
-  version "0.0.30"
-  url "https://github.com/netdur/cplus/releases/download/v0.0.30/cplus-aarch64-apple-darwin.tar.gz"
-  sha256 "18e26fae4a5e2dd67a1a07c80cf07e0bc11fcded9f9cf0e5eb88de3a64ea776f"
+  version "0.1.0"
+  url "https://github.com/netdur/cplus/releases/download/v0.1.0/cplus-aarch64-apple-darwin.tar.gz"
+  sha256 "5214a4d0cedbf415db2cdc5ca985401bd1e0266d5121c1c47fa9b300fda131f0"
   license "MIT"
 
   # Prebuilt for the tested platform only: macOS / Apple Silicon.
